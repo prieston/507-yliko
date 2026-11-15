@@ -12,7 +12,7 @@ https://drive.google.com/drive/folders/1FLleue9cRqKsPQ6zYNggtmfe7nGZjE5u
 | Φάκελος | Ενότητα | Εργαστήρια |
 |---|---|---|
 | [enotita-1](enotita-1/) | Αλγόριθμοι και πολυπλοκότητα | Εργαστήριο 3: το repository 507-algdb, Codespaces, GitHub Pages, ψηλότερο σημείο |
-| [enotita-2](enotita-2/) | Δίκτυα και διαδρομές | Εργαστήριο 4: από τον χάρτη στο γράφημα (`dromoi.js`) <br> Εργαστήριο 5: ο χάρτης του campus και ο Dijkstra (`campus.js`) |
+| [enotita-2](enotita-2/) | Δίκτυα και διαδρομές | Εργαστήριο 4: από τον χάρτη στο γράφημα (`dromoi.js`) <br> Εργαστήριο 5: ο χάρτης του campus και ο Dijkstra (`campus.js`) <br> Εργαστήριο 6: ο γύρος του drone, περιοδεύων πωλητής (`staseis.js`) |
 
 ## Πώς παίρνετε ένα αρχείο στο Codespace σας
 
